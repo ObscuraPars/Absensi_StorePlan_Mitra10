@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Absensi Tim Proyek</title>
+<style>
+:root { --bg:#0f172a; --card:#111827; --muted:#94a3b8; --text:#e5e7eb; --accent:#22c55e; --warn:#ef4444; }
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,Arial;background:linear-gradient(180deg,#0b1020,#0f172a);color:var(--text)}
+.wrap{max-width:480px;margin:0 auto;padding:24px}
+h1{font-size:22px;margin:16px 0;text-align:center}
+.card{background:rgba(17,24,39,.8);backdrop-filter:blur(6px);border:1px solid #1f2937;border-radius:16px;padding:16px}
+label{display:block;font-size:13px;color:var(--muted);margin-top:10px}
+input,select,button,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #1f2937;background:#0b1220;color:var(--text)}
+button{cursor:pointer;margin-top:10px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.muted{font-size:12px;color:var(--muted)}
+.ok{color:var(--accent)} .warn{color:var(--warn)}
+.status{margin-top:10px;padding:10px;background:#0b1220;border:1px dashed #1f2937;border-radius:10px;font-size:12px}
+.videoBox{margin-top:8px;position:relative;border:1px solid #1f2937;border-radius:12px;overflow:hidden}
+video,canvas{width:100%;height:auto;display:block}
+.pill{display:inline-block;padding:4px 8px;border-radius:999px;background:#0b1220;border:1px solid #1f2937;font-size:11px;margin-right:6px}
+.footer{text-align:center;margin-top:14px;font-size:11px;color:#94a3b8}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Absensi Tim Proyek</h1>
+<div class="card">
+<div class="row">
+<div>
+<label>Nama</label>
+<input id="nama" placeholder="Nama lengkap" />
+</div>
+<div>
+<label>ID/NIP (opsional)</label>
+<input id="nip" placeholder="Mis. 19876" />
+</div>
+</div>
+
+
+<label>Lokasi Proyek</label>
+<select id="proyek">
+<option value="">— Pilih proyek —</option>
+</select>
+
+
+<label>Catatan (opsional)</label>
+<input id="catatan" placeholder="Mis. rapat vendor, sitewalk, dsb." />
+
+
+<div class="row">
+<button id="btnIn">✅ Check In</button>
+<button id="btnOut">🏁 Check Out</button>
+</div>
+
+
+<div class="row">
+<button id="btnFoto">📷 Ambil Foto (opsional)</button>
+<button id="btnSync">🔄 Sinkronkan Data Tertunda</button>
+</div>
+
+
+<div class="status" id="stat">
+<div>
+<span class="pill" id="gpsPill">GPS: —</span>
+</html>
